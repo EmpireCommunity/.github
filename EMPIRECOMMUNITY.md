@@ -126,7 +126,7 @@ detalhes ficam no repositório. "—" = o espaço ainda não preencheu; versão 
 | EmpireAssets | Em uso, privado: 363 kits (Kenney All-in-1 3.9, terceiros e addons do Godot em `assets/godot`), catálogo e exportação (também em WAV) | v1.0.0 (2026-11-06); a main já tem o Kenney 3.9, a categoria `godot` e o `--wav` (PRs #8 a #10) | Marca, design e imagens de cada projeto em `projects/` desde 2027-01-02; manutenção; addons do Godot ainda não testados no export web | 90% | 2027-01-02 (Batuta) |
 | EmpireBot | No ar no servidor da comunidade desde 2027-01-01, em versão mínima de teste: moderação, vínculo da conta do Minecraft Java e página de verificação da staff; ligado com os módulos desligados | — (sem release; imagem `8d22407dd5a2`) | Teste da versão mínima com o dono (30 a 40 min); funções novas esperam esse teste. Prioridade atual: a integração com o EmpireCraft (plano em `docs/plan.md`) | 25% | 2027-01-02 (EmpireBot) |
 | EmpireBot-Open | Em desenvolvimento, sem release. Na main: moderação, automod (canal-isca, flood e repetição), cargos e verificação, painéis de cargos, boas-vindas, "meus dados" e permissões; falta o painel web | — (pacotes ainda fora do npm) | Pausado enquanto o EmpireCraft tem prioridade; registro de mensagens no PR #20, aberto | 30% | 2027-01-02 (EmpireBot) |
-| EmpireCommunitySite | No ar em empirecommunity.org, com Termos e Política 3.2 | v1.6.0 (2026-12-24) | Sem trabalho em andamento. Contribuição mensal pronta, fechada e com a abertura pausada; quando abrir, sai com Termos e Política 3.3, depois da v0.1.10 do Donations e da configuração da Stripe | 90% | 2027-01-02 |
+| EmpireCommunitySite | No ar em empirecommunity.org, com Termos e Política 3.2 | v1.7.1 (2027-01-02) | Sem trabalho em andamento. Contribuição mensal pronta, fechada e com a abertura pausada; quando abrir, sai com Termos e Política 3.3, depois da v0.1.10 do Donations e da configuração da Stripe | 90% | 2027-01-02 |
 | EmpireCommunitySite-Donations | No ar na v0.1.9, aberto ao público desde 2026-12-11 (Pix, crédito e débito, pelo Mercado Pago) | v0.1.10 (2026-12-12), ainda fora de produção | Publicar a v0.1.10: autorizada pelo dono, espera a confirmação do teste da cópia de segurança. Depois: (b) mensal pela página da Stripe, pronta e fechada na main; (c) formulário embutido; (d) Discord e EmpireBot | 55% | 2027-01-02 |
 | EmpireCommunitySite-Worker | No ar: contagem de membros do Discord para o site, a cada 12 h | — | Manutenção, sem trabalho em andamento | 100% | 2027-01-02 |
 | EmpireCraft | Em desenvolvimento por um desenvolvedor da comunidade, por PR; nós revisamos. Os arquivos já ligam e desligam em servidores reais no CI, da 1.20.1 à 26.4.1, ainda sem função para o jogador | — (em preparo: v1.0.0-beta.1) | Etapa A, 4 de 9 (A1 a A4 prontas); próxima: A5, configuração, idiomas e log. A beta.1 será para Fabric 1.20.1, lado do servidor | 10% | 2027-01-02 (EmpireBot) |
@@ -416,8 +416,8 @@ prática:
 - Foro: Goiânia-GO. Leis de referência: LGPD e Marco Civil da Internet.
 - Cada serviço hospedado publica Termos e Política em `/pt-br` e `/en-us`, com o mesmo conteúdo nos dois idiomas.
   Versões self-hosted não trazem páginas legais: quem hospeda escreve as próprias.
-- O EmpireBot não tem site próprio: ficará coberto pela Política de Privacidade da EmpireCommunity em
-  empirecommunity.org, numa seção própria (dono, 2026-12-04). Em 2027-01-02 essa seção ainda não foi escrita.
+- O EmpireBot não tem site próprio: tem a sua própria Política de Privacidade, versão 1.0, em
+  https://empirecommunity.org/pt-br/empirebot-privacy-policy/ e em `/en-us` (no ar desde 2027-01-02).
 - Logs de acesso e segurança ficam 6 meses e depois são apagados, exceto o registro de acesso do proxy da VPS, que fica até
   90 dias; ele guarda o caminho completo: não ponha dado pessoal nem token na URL. Os demais dados ficam enquanto em uso e são apagados a
   pedido, exceto o que a lei obrigar a guardar.
