@@ -5,6 +5,7 @@ Este repositório contém as configurações e padrões globais de governança, 
 ## 📁 Estrutura deste Repositório
 
 - **`profile/README.md`**: Página pública principal do perfil da organização no GitHub.
+- **`EMPIRECOMMUNITY.md`**: Contexto comum a todos os projetos: o que é a comunidade, situação de cada projeto, endereços, infraestrutura e regras.
 - **`CODE_OF_CONDUCT.md`**: Código de Conduta (Contributor Covenant v2.1) aplicado a todos os repositórios públicos e privados.
 - **`CONTRIBUTING.md`**: Diretrizes de contribuição, padrões de commit, branching e fluxo de trabalho colaborativo.
 - **`DISCUSSIONS.md`**: Guia de comunicação da comunidade (quando usar Discord vs GitHub Discussions vs Issues).
