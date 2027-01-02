@@ -1,69 +1,94 @@
 <div align="center">
 
-# EmpireCommunity
+<a href="https://empirecommunity.org/pt-br/"><img src="https://raw.githubusercontent.com/EmpireCommunity/.github/main/profile/assets/empirecommunity.png" alt="EmpireCommunity" width="100%"></a>
 
-**Comunidade de jogos e tecnologia, desde 2022.**
+### Comunidade brasileira de jogos e tecnologia, desde 2022
+
+Mantemos servidores de jogos, criamos bots e jogos para o Discord<br>e publicamos boa parte do que construímos como código aberto.
 
 [![Discord](https://img.shields.io/badge/Discord-Entrar-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://empirecommunity.org/discord)
+[![Site](https://img.shields.io/badge/Site-empirecommunity.org-35254A?style=for-the-badge)](https://empirecommunity.org/pt-br/)
+[![Membros no Discord](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fempirecommunity.org%2Fdata%2Fmembers.json&query=%24.discord.members&label=Membros&color=35254A&style=for-the-badge)](https://empirecommunity.org/discord)
+
+[Read in English](https://github.com/EmpireCommunity/.github/blob/main/profile/README.en.md)
 
 </div>
 
-A EmpireCommunity existe para que ninguém precise jogar sozinho. Reunimos quem gosta de jogos e de tecnologia em um ambiente amigável e mantemos servidores para que cada pessoa possa entrar no mundo quando quiser, de graça, com o apoio de doações voluntárias.
+## Quem somos
 
-Tudo começou em 20 de agosto de 2022, com um servidor no Discord. Hoje mantemos servidores de Minecraft com modpacks, e o acesso se dá pelo Discord. Aqui no GitHub ficam os bots, as ferramentas e os jogos que a comunidade constrói.
+A EmpireCommunity existe para que ninguém precise jogar sozinho. Começamos em 20 de agosto de 2022, com um servidor no Discord, e hoje reunimos quem gosta de jogar e quem gosta de criar.
 
-*[Read in English](#in-english)*
+Participar é gratuito. A comunidade se mantém com [contribuições voluntárias](https://empirecommunity.org/pt-br/contribute/), e o que entra e o que sai fica na [página de transparência](https://empirecommunity.org/pt-br/transparency/).
 
-## Projetos
+## O que fazemos
 
-### EmpireMuse
+- **Servidores de jogos:** Minecraft, com acesso pelo Discord. Outros jogos, como Sons of the Forest, entram em sessões do grupo, e os membros podem pedir novos. Veja os [servidores](https://empirecommunity.org/pt-br/game-servers/) e o [status dos serviços](https://status.empirecommunity.cloud).
+- **Produtos para o Discord:** música, jogos de mesa e gestão de comunidades.
+- **Ferramentas abertas:** mods, extensões e utilitários que nasceram de uma necessidade nossa e podem servir a outras comunidades.
 
-| Repositório | O que é |
+## Nossos projetos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://muse.empirecommunity.org"><img src="https://raw.githubusercontent.com/EmpireCommunity/.github/main/profile/assets/empiremuse.jpg" alt="EmpireMuse" width="100%"></a>
+<h3>EmpireMuse</h3>
+<p><strong>No ar</strong></p>
+<p>Bot de música para o Discord, com player interativo, fila compartilhada, rádios ao vivo e painel web. O player também abre dentro do próprio Discord.</p>
+<p><a href="https://muse.empirecommunity.org">Conhecer</a> | <a href="https://github.com/EmpireCommunity/EmpireMuse">Código</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/EmpireCommunity/EmpireHubGames"><img src="https://raw.githubusercontent.com/EmpireCommunity/.github/main/profile/assets/empirehub.png" alt="EmpireHub" width="100%"></a>
+<h3>EmpireHub</h3>
+<p><strong>Em beta na nossa comunidade</strong></p>
+<p>Jogos de mesa para jogar com os amigos sem sair do Discord: dominó, damas, xadrez, ludo, sinuca, truco, capote e Duno.</p>
+<p><a href="https://github.com/EmpireCommunity/EmpireHubGames">Jogos</a> | <a href="https://github.com/EmpireCommunity/EmpireHubGamesDevelopment">Criar um jogo</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/EmpireCommunity/EmpireBot-Open"><img src="https://raw.githubusercontent.com/EmpireCommunity/.github/main/profile/assets/empirebot.png" alt="EmpireBot" width="100%"></a>
+<h3>EmpireBot</h3>
+<p><strong>Em desenvolvimento</strong></p>
+<p>Bot de gestão de comunidades: moderação, proteção automática, cargos e boas-vindas. A versão aberta pode ser hospedada por qualquer pessoa.</p>
+<p><a href="https://github.com/EmpireCommunity/EmpireBot-Open">Código da versão aberta</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/EmpireCommunity/EmpireCraft"><img src="https://raw.githubusercontent.com/EmpireCommunity/.github/main/profile/assets/empirecraft.png" alt="EmpireCraft" width="100%"></a>
+<h3>EmpireCraft</h3>
+<p><strong>Em desenvolvimento, ainda sem download</strong></p>
+<p>Mod e plugin que vai ligar os servidores de Minecraft da comunidade ao Discord, com um só código para as principais plataformas.</p>
+<p><a href="https://github.com/EmpireCommunity/EmpireCraft">Código</a> | <a href="https://github.com/EmpireCommunity/EmpireCraft/blob/main/ROADMAP.md">Roteiro</a></p>
+</td>
+</tr>
+</table>
+
+## Mais código aberto
+
+| Projeto | Para que serve |
 | :--- | :--- |
-| [EmpireMuse](https://github.com/EmpireCommunity/EmpireMuse) | Bot de música para Discord, gratuito e de código aberto, com player interativo, comandos de barra, vários bots em conjunto, Last.fm e painel web em [muse.empirecommunity.org](https://muse.empirecommunity.org). Python, disnake e Lavalink. |
-| [EmpireMuse-RPC-app](https://github.com/EmpireCommunity/EmpireMuse-RPC-app) | Aplicativo de desktop que mostra no seu perfil do Discord a música tocando no bot. |
-| [EmpireMuse-LL-binaries](https://github.com/EmpireCommunity/EmpireMuse-LL-binaries) | Espelho dos binários do Lavalink e de plugins, vindos das fontes oficiais, com SHA-256 conferido. |
-| [EmpireMuse-jishaku](https://github.com/EmpireCommunity/EmpireMuse-jishaku) | Fork do jishaku para disnake: cog de depuração e testes para quem desenvolve bots. |
+| [EmpirePanel-Extension-MCP](https://github.com/EmpireCommunity/EmpirePanel-Extension-MCP) | Extensão do painel Pterodactyl 2.0 que permite administrar servidores de jogos por agentes de IA, com as permissões de cada usuário |
+| [discord-development-plugin-cc](https://github.com/EmpireCommunity/discord-development-plugin-cc) | Plugin do Claude Code para criar bots, atividades e integrações para o Discord |
+| [github-worker-relay](https://github.com/EmpireCommunity/github-worker-relay) | Worker da Cloudflare que leva ao Discord os lançamentos e avisos do GitHub |
+| [EmpireCommunitySite](https://github.com/EmpireCommunity/EmpireCommunitySite) | O site da comunidade, em Astro e TypeScript |
+| [EmpireCommunitySite-Worker](https://github.com/EmpireCommunity/EmpireCommunitySite-Worker) | Contagem pública de membros usada no site e nesta página |
+| [EmpireMuse-RPC-app](https://github.com/EmpireCommunity/EmpireMuse-RPC-app) | Aplicativo que mostra no seu perfil do Discord a música que toca no EmpireMuse |
+| [EmpireMuse-LL-binaries](https://github.com/EmpireCommunity/EmpireMuse-LL-binaries) | Binários do Lavalink e de plugins, copiados das fontes oficiais e conferidos |
+| [EmpireMuse-jishaku](https://github.com/EmpireCommunity/EmpireMuse-jishaku) | Ferramenta de depuração e testes para bots em disnake |
 
-### EmpireHub
+Cada repositório indica a própria licença. Os logos e as imagens das marcas não fazem parte delas: todos os direitos reservados.
 
-Jogos de mesa, tabuleiro e cartas dentro do Discord, como Discord Activity.
+## Participe
 
-| Repositório | O que é |
-| :--- | :--- |
-| [EmpireHubEngine](https://github.com/EmpireCommunity/EmpireHubEngine) | Game engine e biblioteca central de assets: 2D, 3D, áudio e Phaser. |
-| [EmpireHubGames](https://github.com/EmpireCommunity/EmpireHubGames) | Catálogo e aplicação de jogos da plataforma. |
-| [EmpireHubGamesDevelopment](https://github.com/EmpireCommunity/EmpireHubGamesDevelopment) | Ponto de entrada para criar um novo jogo: guia, template e lista de ideias. |
-| [EmpireHubSite](https://github.com/EmpireCommunity/EmpireHubSite) | Site institucional do EmpireHub. |
+- **Jogue com a gente:** [entre no Discord](https://empirecommunity.org/discord) e diga o que você gosta de jogar.
+- **Ajude a construir:** leia o [guia de contribuição](https://github.com/EmpireCommunity/.github/blob/main/CONTRIBUTING.md) e escolha um projeto. Contribuições feitas com apoio de IA também são bem-vindas, com os mesmos critérios de qualidade e segurança.
+- **Tire uma dúvida ou dê uma ideia:** veja [onde falar o quê](https://github.com/EmpireCommunity/.github/blob/main/DISCUSSIONS.md) e os canais de [suporte](https://github.com/EmpireCommunity/.github/blob/main/SUPPORT.md).
+- **Encontrou uma falha de segurança?** Siga a [política de segurança](https://github.com/EmpireCommunity/.github/blob/main/SECURITY.md) e não abra uma issue pública.
 
-### Comunidade e ferramentas
+Todos seguem o mesmo [código de conduta](https://github.com/EmpireCommunity/.github/blob/main/CODE_OF_CONDUCT.md).
 
-| Repositório | O que é |
-| :--- | :--- |
-| [EmpireCommunitySite](https://github.com/EmpireCommunity/EmpireCommunitySite) | Site da comunidade. Astro, TypeScript e Tailwind CSS. |
-| [EmpireCraft](https://github.com/EmpireCommunity/EmpireCraft) | Mod para Minecraft. |
-| [github-worker-relay](https://github.com/EmpireCommunity/github-worker-relay) | Cloudflare Worker que anuncia no Discord as releases da organização. |
-| [.github](https://github.com/EmpireCommunity/.github) | Este perfil e os guias de colaboração. |
+<div align="center">
 
-Cada repositório indica a própria licença. O logo da EmpireCommunity não faz parte dessas licenças: todos os direitos reservados.
+[Discord](https://empirecommunity.org/discord) | [Site](https://empirecommunity.org/pt-br/) | [contact@empirecommunity.org](mailto:contact@empirecommunity.org)
 
-## Como colaborar
-
-Contribuições são bem-vindas, inclusive as feitas com apoio de agentes de IA, desde que sigam os mesmos critérios de qualidade e segurança.
-
-- [Guia de contribuição](https://github.com/EmpireCommunity/.github/blob/main/CONTRIBUTING.md)
-- [Onde falar o quê](https://github.com/EmpireCommunity/.github/blob/main/DISCUSSIONS.md)
-- [Suporte](https://github.com/EmpireCommunity/.github/blob/main/SUPPORT.md)
-- [Código de Conduta](https://github.com/EmpireCommunity/.github/blob/main/CODE_OF_CONDUCT.md)
-- [Política de Segurança](https://github.com/EmpireCommunity/.github/blob/main/SECURITY.md): não abra issue pública para relatar uma vulnerabilidade.
-
-## Contato
-
-- **Discord:** [entre na comunidade](https://empirecommunity.org/discord)
-- **E-mail:** [contact@empirecommunity.org](mailto:contact@empirecommunity.org)
-
-## In English
-
-EmpireCommunity exists so that no one has to play alone. We bring together people who enjoy games and technology in a friendly environment, and we keep servers running so that anyone can enter the world whenever they want, for free, with the support of voluntary donations.
-
-Most of the community is Brazilian, so day-to-day conversation happens in Portuguese. [Discord](https://empirecommunity.org/discord) is also the channel for contact, support and collaboration in English. Issues and pull requests are welcome in either language: start with the [contributing guide](https://github.com/EmpireCommunity/.github/blob/main/CONTRIBUTING.md), and please report vulnerabilities privately, as the [security policy](https://github.com/EmpireCommunity/.github/blob/main/SECURITY.md) explains.
+</div>
