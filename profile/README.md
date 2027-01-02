@@ -22,7 +22,7 @@ Participar é gratuito. A comunidade se mantém com [contribuições voluntária
 
 ## O que fazemos
 
-- **Servidores de jogos:** Minecraft, Project Zomboid, Factorio, Sons of the Forest, Counter-Strike 1.6 e outros, ligados conforme a procura. Veja os [servidores](https://empirecommunity.org/pt-br/game-servers/) e o [status dos serviços](https://status.empirecommunity.cloud).
+- **Servidores de jogos:** Minecraft, com acesso pelo Discord. Outros jogos, como Sons of the Forest, entram em sessões do grupo, e os membros podem pedir novos. Veja os [servidores](https://empirecommunity.org/pt-br/game-servers/) e o [status dos serviços](https://status.empirecommunity.cloud).
 - **Produtos para o Discord:** música, jogos de mesa e gestão de comunidades.
 - **Ferramentas abertas:** mods, extensões e utilitários que nasceram de uma necessidade nossa e podem servir a outras comunidades.
 

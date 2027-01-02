@@ -24,7 +24,7 @@ Most members are Brazilian, so daily conversation is in Portuguese. English is w
 
 ## What we do
 
-- **Game servers:** Minecraft, Project Zomboid, Factorio, Sons of the Forest, Counter-Strike 1.6 and others, switched on as people ask for them. See the [servers](https://empirecommunity.org/en-us/game-servers/) and the [service status](https://status.empirecommunity.cloud).
+- **Game servers:** Minecraft, with access through Discord. Other games, such as Sons of the Forest, run in group sessions, and members can ask for new ones. See the [servers](https://empirecommunity.org/en-us/game-servers/) and the [service status](https://status.empirecommunity.cloud).
 - **Products for Discord:** music, tabletop games and community management.
 - **Open tools:** mods, extensions and utilities that came from a need of ours and can serve other communities.
 
